@@ -655,6 +655,13 @@ search-results pages as a browser renders them: the site's own grid carries
 no listing data in any structured block, so rows come from the rendered
 tiles. See [What this actually does](#what-this-actually-does).
 
+### Is there a Zimmo scraper API?
+
+No hosted API: this is a command-line tool you run yourself, and one command
+writes the rows to JSON or CSV with a `.meta.json` file beside them that
+records whether the run completed. To run it on a schedule, put the
+[Quick start](#quick-start) command in cron or a CI job.
+
 ### Is it legal to scrape zimmo.be?
 
 This is not legal advice. Scraping public pages is permitted in many
